@@ -123,3 +123,4 @@ Yes, the multi-measurement view lets you run transfer function, spectrum, and im
 Smaart is a registered trademark of Rational Acoustics LLC. Windows is a trademark of Microsoft Corporation. Feature names and menu paths refer to current Smaart releases and may differ slightly between versions.
 
 <!-- m:7d3c46080e -->
+
